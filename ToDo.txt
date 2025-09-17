@@ -1,0 +1,4 @@
+TO DOs
+- pagination for gallery
+- generate thumbnail for content
+- get rid of break
